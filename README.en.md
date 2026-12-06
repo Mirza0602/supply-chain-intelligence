@@ -91,3 +91,7 @@ Azure DevOps `main` is the single source of truth. The Fabric workspace is conne
 ## License
 
 MIT, see [LICENSE](LICENSE). All data is synthetic (`data/generate_raw_data.py`). Any resemblance to real companies is coincidental.
+
+## Contact
+
+mail@mirza-data.de, [mirza-data.de](https://mirza-data.de). This project is a reference for my freelance work with Power BI, Microsoft Fabric and SQL Server.
