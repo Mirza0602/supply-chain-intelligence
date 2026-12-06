@@ -132,6 +132,8 @@ Die vollständigen Regeln stehen in [CLAUDE.md](CLAUDE.md).
 3. Die Notebooks nacheinander ausführen: `nb_bronze_ingestion`, `nb_silver_transformation`, `nb_gold_transformation`, danach `nb_data_quality_tests`.
 4. `rp_supplychain_overview.pbip` in Power BI Desktop öffnen.
 
-## Lizenz
+## Lizenz und Kontakt
 
 MIT, siehe [LICENSE](LICENSE). Alle Daten sind synthetisch erzeugt (`data/generate_raw_data.py`). Ähnlichkeiten mit realen Unternehmen sind zufällig.
+
+Kontakt: mail@mirza-data.de, [mirza-data.de](https://mirza-data.de). Das Projekt ist eine Referenz für mein Freelance-Angebot zu Power BI, Microsoft Fabric und SQL Server.
